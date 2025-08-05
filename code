@@ -1,0 +1,25 @@
+auction = {}
+
+name = input("What is your name? ")
+bid = int(input("What is your bid? "))
+winner = 0
+
+auction[name] = bid
+
+more_bid = input("Are there any other bidders? Type 'yes or 'no'. ")
+
+while more_bid == 'yes':
+    print("\n" * 100)
+    name = input("What is your name? ")
+    bid = int(input("What is your bid? "))
+    auction[name] = bid
+    print("\n" * 100)
+    more_bid = input("Are there any other bidders? Type 'yes or 'no'.")
+
+
+for key in auction:
+    i = auction[key]
+    if i >= auction[key]:
+        winner = key
+
+print("The winner is", winner, "with a bid of", auction[winner], "!")
